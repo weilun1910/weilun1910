@@ -12,6 +12,6 @@ I'm a CS and Economics student at Yale. I lead product projects that revamp work
 
 ### More on my website
 
-Code and designs from my work for companies can't go on GitHub, so that work lives on my website. It has case studies for [Lenovo](https://www.felixweilunlee.com/work/lenovo/), [dbrand](https://www.felixweilunlee.com/work/dbrand/), [LinkedIn](https://www.felixweilunlee.com/work/linkedin/), [Tabs AI](https://www.felixweilunlee.com/work/tabs/) and [Maxis](https://www.felixweilunlee.com/work/maxis/), along with [my other AI projects](https://www.felixweilunlee.com/work/ai/).
+Code and designs from my work for companies can't go on GitHub, so that work lives on my website. It has case studies for [Lenovo](https://www.felixweilunlee.com/#lenovo), [dbrand](https://www.felixweilunlee.com/#dbrand), [LinkedIn](https://www.felixweilunlee.com/#linkedin), [Tabs AI](https://www.felixweilunlee.com/#tabs) and [Maxis](https://www.felixweilunlee.com/#maxis), along with [my other AI projects](https://www.felixweilunlee.com/#ai).
 
 **[felixweilunlee.com](https://www.felixweilunlee.com)**
